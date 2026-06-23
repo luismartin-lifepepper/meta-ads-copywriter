@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meta Ads Copywriter Copy</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <div>
+          <p class="eyebrow" data-i18n="eyebrow">Meta Ads Copywriter Copy</p>
+          <h1 data-i18n="title">Generate Meta ad copy fast.</h1>
+          <p class="hero-copy" data-i18n="subtitle">
+            Choose a framework, choose a style, describe your audience and product, then generate ready-to-use ad copy.
+          </p>
+        </div>
+
+        <label class="language-picker">
+          <span data-i18n="languageLabel">Language</span>
+          <select id="languageSelect" aria-label="Language"></select>
+        </label>
+      </section>
+
+      <section class="card" id="onboarding">
+        <div class="card-header">
+          <div>
+            <p class="eyebrow" data-i18n="getStartedLabel">Get started</p>
+            <h2 data-i18n="onboardingTitle">Create your ad copy</h2>
+          </div>
+          <button class="secondary" id="randomButton" type="button" data-i18n="randomButton">
+            Random framework + style
+          </button>
+        </div>
+
+        <form id="copyForm">
+          <div class="field-group">
+            <div class="field-title-row">
+              <h3 data-i18n="frameworkLabel">Choose a copy framework:</h3>
+              <button class="link-button" id="frameworkHelpButton" type="button" data-i18n="frameworkHelp">
+                Help me choose
+              </button>
+            </div>
+            <div class="choice-grid" id="frameworkChoices"></div>
+          </div>
+
+          <div class="field-group">
+            <div class="field-title-row">
+              <h3 data-i18n="styleLabel">Choose a copywriting style:</h3>
+              <button class="link-button" id="styleHelpButton" type="button" data-i18n="styleHelp">
+                Help me choose
+              </button>
+            </div>
+            <div class="choice-grid" id="styleChoices"></div>
+          </div>
+
+          <div class="field-group">
+            <label for="audience" data-i18n="audienceLabel">
+              Describe your target audience
+            </label>
+            <textarea id="audience" name="audience" rows="5" data-i18n-placeholder="audiencePlaceholder"></textarea>
+          </div>
+
+          <div class="field-group">
+            <label for="product" data-i18n="productLabel">
+              Describe the product you're selling and its unique points
+            </label>
+            <textarea id="product" name="product" rows="5" data-i18n-placeholder="productPlaceholder"></textarea>
+          </div>
+
+          <p class="selection-note" id="selectionNote"></p>
+
+          <button class="primary" id="generateButton" type="submit" data-i18n="generateButton">
+            Generate Meta ad copy
+          </button>
+        </form>
+      </section>
+
+      <section class="guide card hidden" id="guidePanel" aria-live="polite">
+        <div class="card-header">
+          <h2 id="guideTitle"></h2>
+          <button class="secondary" id="closeGuideButton" type="button" data-i18n="closeGuide">
+            Close
+          </button>
+        </div>
+        <div id="guideContent"></div>
+      </section>
+
+      <section class="card output-card hidden" id="outputSection" aria-live="polite">
+        <div class="card-header">
+          <h2 data-i18n="outputTitle">Generated ad copy</h2>
+          <button class="secondary" id="copyButton" type="button" data-i18n="copyButton">
+            Copy
+          </button>
+        </div>
+        <div id="statusMessage" class="status"></div>
+        <article id="output" class="output"></article>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
