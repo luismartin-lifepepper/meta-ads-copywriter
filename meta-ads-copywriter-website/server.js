@@ -20,15 +20,17 @@ const supportedLocales = new Set([
   "es-ES",
   "zh-TW",
   "zh-HK",
+  "zh-CN",
   "ko-KR",
 ]);
 
 const localeNames = {
   "ja-JP": "日本語",
-  "en-US": "English (United States)",
+  "en-US": "English",
   "es-ES": "Español",
-  "zh-TW": "繁體中文（台灣）",
-  "zh-HK": "繁體中文（香港）",
+  "zh-TW": "正體中文",
+  "zh-HK": "繁體中文",
+  "zh-CN": "简体中文",
   "ko-KR": "한국어",
 };
 
